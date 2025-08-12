@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Events | Event Booking System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body id="my-events-page" class="bg-gray-100 min-h-screen p-8">
+
+  <div class="container mx-auto max-w-6xl bg-white p-8 rounded-2xl shadow-lg">
+    <h1 class="text-4xl font-bold text-center text-gray-800 mb-8">Event Booking System</h1>
+
+    <!-- Navigation Links -->
+    <div class="flex justify-center mb-8 border-b-2 border-gray-200">
+      <a href="index.html" class="nav-link px-6 py-3 font-semibold text-gray-600 hover:text-indigo-600">Event
+        Listings</a>
+      <a href="create-event.html" class="nav-link px-6 py-3 font-semibold text-gray-600 hover:text-indigo-600">Create
+        Event</a>
+      <a href="my-events.html" class="nav-link px-6 py-3 font-semibold text-indigo-600 border-b-2 border-indigo-600">My
+        Events</a>
+      <a href="my-bookings.html" class="nav-link px-6 py-3 font-semibold text-gray-600 hover:text-indigo-600">My
+        Bookings</a>
+    </div>
+
+    <h2 class="text-3xl font-bold text-gray-700 mb-6">My Events</h2>
+    <div id="my-events-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Organizer's events will be rendered here by script.js -->
+    </div>
+    <p id="no-my-events-message" class="text-center text-gray-500 py-8 hidden">You have not created any events yet.</p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
